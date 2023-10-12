@@ -1,0 +1,5 @@
+Tests: require
+Depends: node-prismjs
+
+Test-Command: mocha tests/testrunner-tests.js && mocha tests/run.js
+Depends: @, mocha, chai, node-yargs
