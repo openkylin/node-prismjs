@@ -2,23 +2,25 @@ Source: node-prismjs
 Section: javascript
 Priority: optional
 Maintainer: Openkylin Developers <packaging@lists.openkylin.top>
-Build-Depends:
- debhelper (>= 11~)
- , nodejs
+Build-Depends: chai <!nocheck>
+ , debhelper-compat (= 13)
+ , dh-sequence-nodejs
  , mocha <!nocheck>
- , chai <!nocheck>
+ , node-jsdom <!nocheck>
  , node-yargs <!nocheck>
-Standards-Version: 4.5.0
-Homepage: https://github.com/LeaVerou/prism#readme
+ , terser
+Standards-Version: 4.6.1
 Vcs-Git: https://gitee.com/openkylin/node-prismjs.git
 Vcs-Browser: https://gitee.com/openkylin/node-prismjs
+Homepage: https://github.com/LeaVerou/prism
+Testsuite: autopkgtest-pkg-nodejs
+Rules-Requires-Root: no
 
 Package: node-prismjs
 Architecture: all
-Depends:
- ${misc:Depends}
- , nodejs
- , node-clipboard (>= 1.7.1)
+Depends: ${misc:Depends}
+ , node-clipboard
+Provides: ${nodejs:Provides}
 Description: Lightweight, robust, elegant syntax highlighting
  A spin-off project from Dabblet. Some of its unique features include:
   * It’s tiny. The core is only 1.5KB minified & gzipped.

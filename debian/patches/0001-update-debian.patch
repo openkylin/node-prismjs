@@ -1,0 +1,35 @@
+From: kreiserlee <liyang01@kylinos.cn>
+Date: Tue, 18 Jun 2024 15:23:14 +0800
+Subject: update debian/
+
+---
+ tests/helper/test-case.js | 9 +--------
+ 1 file changed, 1 insertion(+), 8 deletions(-)
+
+diff --git a/tests/helper/test-case.js b/tests/helper/test-case.js
+index d69e2c3..f472e65 100644
+--- a/tests/helper/test-case.js
++++ b/tests/helper/test-case.js
+@@ -3,7 +3,6 @@
+ const fs = require('fs');
+ const path = require('path');
+ const { assert } = require('chai');
+-const Prettier = require('prettier');
+ const PrismLoader = require('./prism-loader');
+ const TokenStreamTransformer = require('./token-stream-transformer');
+ 
+@@ -257,13 +256,7 @@ class HighlightHTMLRunner {
+ 	 * @returns {string}
+ 	 */
+ 	print(actual) {
+-		return Prettier.format(actual, {
+-			printWidth: 100,
+-			tabWidth: 4,
+-			useTabs: true,
+-			htmlWhitespaceSensitivity: 'ignore',
+-			filepath: 'fake.html',
+-		});
++		return actual
+ 	}
+ 	/**
+ 	 * @param {string} actual

@@ -1,3 +1,9 @@
+node-prismjs (1.29.0+dfsg+~1.26.0-ok1) nile; urgency=medium
+
+  * update upstream version
+
+ -- liyang <liyang01@kylinos.cn>  Tue, 18 Jun 2024 15:17:58 +0800
+
 node-prismjs (1.11.0+dfsg-ok1) nile; urgency=medium
 
   * Build for openkylin.
