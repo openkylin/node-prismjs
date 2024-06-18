@@ -1,6 +1,3 @@
-<h1>YAML</h1>
-<p>To use this language, use the class "language-yaml".</p>
-
 <h2>Null and Boolean</h2>
 <pre><code>---
 A null: null
@@ -92,7 +89,7 @@ bill-to: &id001
     state   : MI
     postal  : 48046
 ship-to:
-  <<: *id001
+  &lt;&lt;: *id001
   product:
     - sku         : BL394D
       quantity    : 4
