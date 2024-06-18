@@ -1,3 +1,9 @@
+node-prismjs (1.29.0+dfsg+~1.26.0-ok2) nile; urgency=medium
+
+  * fix build error 
+
+ -- liyang <liyang01@kylinos.cn>  Tue, 18 Jun 2024 16:00:51 +0800
+
 node-prismjs (1.29.0+dfsg+~1.26.0-ok1) nile; urgency=medium
 
   * update upstream version
