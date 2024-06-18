@@ -1,6 +1,3 @@
-<h1>Perl</h1>
-<p>To use this language, use the class "language-perl".</p>
-
 <h2>Comments</h2>
 <pre><code># Single line comment
 =head1 Here There
@@ -57,10 +54,10 @@ $1, $_, %!;</code></pre>
     $conf{user} = delete $conf{username} unless $conf{user};
   }
   else { # Process .pause manually
-    open my $pauserc, '<', $filename
+    open my $pauserc, '&lt;', $filename
       or die "can't open $filename for reading: $!";
 
-    while (<$pauserc>) {
+    while (&lt;$pauserc>) {
       chomp;
       next unless $_ and $_ !~ /^\s*#/;
 

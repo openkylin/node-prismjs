@@ -1,15 +1,18 @@
 ""
 "fo\"obar"
-'turkey
+"
+multi
+line
+"
 
 ----------------------------------------------------
 
 [
 	["string", "\"\""],
 	["string", "\"fo\\\"obar\""],
-	["string", "'turkey"]
+	["string", "\"\r\nmulti\r\nline\r\n\""]
 ]
 
 ----------------------------------------------------
 
-Checks for strings and symbols.
+Checks for strings.

@@ -4,23 +4,31 @@ method<int, char>();
 ----------------------------------------------------
 
 [
-	["keyword", "void"],
-	["generic-method", [ "method",
-		["punctuation", "<"],
-		"T",
-		["punctuation", ","],
-		" U",
-		["punctuation", ">"]
+	["return-type", [
+		["keyword", "void"]
+	]],
+	["generic-method", [
+		["function", "method"],
+		["generic", [
+			["punctuation", "<"],
+			"T",
+			["punctuation", ","],
+			" U",
+			["punctuation", ">"]
+		]]
 	]],
 	["punctuation", "("],
 	["punctuation", ")"],
 	["punctuation", ";"],
-	["generic-method", [ "method",
-		["punctuation", "<"],
-		["keyword", "int"],
-		["punctuation", ","],
-		["keyword", "char"],
-		["punctuation", ">"]
+	["generic-method", [
+		["function", "method"],
+		["generic", [
+			["punctuation", "<"],
+			["keyword", "int"],
+			["punctuation", ","],
+			["keyword", "char"],
+			["punctuation", ">"]
+		]]
 	]],
 	["punctuation", "("],
 	["punctuation", ")"],

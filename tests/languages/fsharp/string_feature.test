@@ -14,10 +14,6 @@ bar"
 bar"""
 """foo"""B
 
-'a'
-'\''
-'\\'
-
 ----------------------------------------------------
 
 [
@@ -33,13 +29,9 @@ bar"""
 
 	["string", "\"\"\"\"\"\""],
 	["string", "\"\"\"fo\"\"o\"\r\nbar\"\"\""],
-	["string", "\"\"\"foo\"\"\"B"],
-
-	["string", "'a'"],
-	["string", "'\\''"],
-	["string", "'\\\\'"]
+	["string", "\"\"\"foo\"\"\"B"]
 ]
 
 ----------------------------------------------------
 
-Checks for normal strings, verbatim strings, triple-quoted strings and character literals.
+Checks for normal strings, verbatim strings, and triple-quoted strings.
